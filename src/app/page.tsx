@@ -5,6 +5,7 @@ import Introduction from "@/sections/Introduction";
 import Features from "@/sections/Features";
 import Integrations from "@/sections/Integrations";
 import FAQ from "@/sections/FAQ";
+import CallToAction from "@/sections/CallToAction";
 export default function Home() {
   return (
     <>
@@ -15,6 +16,7 @@ export default function Home() {
       <Features />
       <Integrations />
       <FAQ />
+      <CallToAction />
     </>
   );
 }
