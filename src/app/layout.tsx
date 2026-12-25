@@ -12,6 +12,10 @@ const inter = Inter({
 export const metadata: Metadata = {
     title: "Modern Design Tool Landing Page",
     description: "Created with the help of Frontend Tribe",
+    icons: {
+        icon: "/favicon.ico",
+        shortcut: "/favicon.ico",
+    },
 };
 
 export default function RootLayout({
